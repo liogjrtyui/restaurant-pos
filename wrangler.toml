@@ -1,0 +1,9 @@
+name = "restaurant-pos"
+compatibility_date = "2026-05-06"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = ".vercel/output/static"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "restaurant-db"
+database_id = "dev-local"
